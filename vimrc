@@ -19,6 +19,8 @@ set background=dark
 autocmd FileType cpp setlocal keywordprg=cppman
 autocmd FileType go setlocal keywordprg=go\ doc
 
+set autochdir
+
 call plug#begin()
 Plug 'lervag/vimtex'
 call plug#end()
